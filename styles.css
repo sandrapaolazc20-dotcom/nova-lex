@@ -25,3 +25,22 @@ main h1 {
     font-size: 32px;
     margin-bottom: 15px;
 }
+img {
+    max-width: 100%;
+}
+
+footer {
+    background-color: #1E3A5F;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer h2 {
+    margin: 0;
+}
+
+footer p {
+    margin: 5px;
+}
