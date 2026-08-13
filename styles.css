@@ -1,83 +1,12 @@
-* {
-    box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f5f7fa;
-}
-
-header,
-main,
-footer {
-    width: 100%;
-}
-
-img {
-    max-width: 100%;
-}
-.header {
-    background-color: #1e3a5f;
-    color: white;
-    padding: 20px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.logo img {
-    width: 120px;
-}
-
-.header nav {
-    display: flex;
-    gap: 20px;
-}
-
-.header nav a {
-    color: white;
-    text-decoration: none;
-}
-.main {
-    padding: 50px 20px;
+main {
+    background-color: #f4f6f8;
+    padding: 40px 30px;
     text-align: center;
 }
 
-.hero {
-    background-color: white;
-    padding: 40px;
-    border-radius: 15px;
-    margin-bottom: 30px;
-}
 
-.hero h1 {
-    color: #1e3a5f;
-    font-size: 36px;
-}
-
-.hero p {
-    font-size: 18px;
-}
-
-.hero button {
-    background-color: #2563eb;
-    color: white;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 8px;
-    cursor: pointer;
-}
-
-.servicios {
-    display: flex;
-    justify-content: center;
-    gap: 30px;
-}
-
-.servicios article {
-    background-color: white;
-    padding: 25px;
-    width: 300px;
-    border-radius: 12px;
+main h1 {
+    color: #1E3A5F;
+    font-size: 32px;
+    margin-bottom: 15px;
 }
