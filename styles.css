@@ -17,3 +17,25 @@ footer {
 img {
     max-width: 100%;
 }
+.header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 120px;
+}
+
+.header nav {
+    display: flex;
+    gap: 20px;
+}
+
+.header nav a {
+    color: white;
+    text-decoration: none;
+}
