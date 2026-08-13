@@ -13,3 +13,15 @@ header img {
     width: auto;
     object-fit: contain;
 }
+main {
+    background-color: #f4f6f8;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+
+main h1 {
+    color: #1E3A5F;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
