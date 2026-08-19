@@ -4,15 +4,41 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 15px 30px;
+    padding: 10px 30px;
+    height: 70px;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Menú */
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
 }
 
 
-header img {
-    height: 60px;
-    width: auto;
-    object-fit: contain;
+nav a:hover {
+    color: aqua;
 }
+
 main {
     background-color: #f4f6f8;
     padding: 40px 30px;
